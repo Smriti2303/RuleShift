@@ -1,5 +1,8 @@
 # RuleShift
 
+**[Launch the live browser edition](https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/)** — try the synthetic data and local processing without installation. The browser edition supports local CSV/TXT/JSON inputs where applicable, tab-session history and exports. For XLSX/PDF/DOCX formats, durable history and the full Python backend, use the local application below.
+
+
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-local%20history-0F80CC?style=flat-square)

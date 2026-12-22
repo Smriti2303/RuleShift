@@ -30,9 +30,15 @@ This is a functional, local-first MVP designed for operations teams and software
 
 `Compare policy versions → map rule → upload cases → replay → review impact`
 
-## Interface and evidence
+## Screenshots and interface
 
 The dashboard includes interactive KPIs, visual summaries, navigation, file imports, review filters, export controls and local run history. The figure above displays results calculated from the included fictional dataset.
+
+![RuleShift running in Chromium with synthetic demonstration data](docs/screenshots/overview.png)
+
+*Actual application screenshot captured by GitHub Actions in Chromium.*
+
+**Gallery:** [Dependencies](docs/screenshots/dependencies.png) · [Documents](docs/screenshots/documents.png) · [Mobile view](docs/screenshots/mobile.png)
 
 The [screenshot workflow](https://github.com/Smriti2303/RuleShift/actions/workflows/screenshots.yml) runs the actual application, validates the demo KPIs, and captures desktop workspace and mobile screenshots as a workflow artifact. To reproduce them locally:
 
@@ -92,7 +98,7 @@ Fictional approval policy moves a threshold from 25,000 to 50,000. Of 16 cases, 
 python -m unittest discover -s tests -v
 ```
 
-Eight automated backend tests passed in the development environment. A live HTTP check also validated the application page, health and demo endpoints, analysis and report exports; JavaScript syntax and a DOM test harness using the actual HTTP service passed. A real graphical browser test could not be run because Chromium was unavailable and the download was blocked. The Windows launcher, Docker configuration and GitHub CI have not been executed.
+Eight automated backend tests passed in the development environment. A live HTTP check also validated the application page, health and demo endpoints, analysis and report exports; JavaScript syntax and a DOM test harness using the actual HTTP service passed. The GitHub Actions test workflow and real Chromium screenshot workflow both completed successfully, verifying the running dashboard, default demo KPIs and navigation across desktop and mobile capture. Windows launcher and Docker configuration have not been executed.
 
 ## Application architecture
 

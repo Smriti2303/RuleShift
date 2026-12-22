@@ -33,6 +33,14 @@ This is a functional, local-first MVP designed for operations teams and software
 
 `Compare policy versions → map rule → upload cases → replay → review impact`
 
+## Engineering review: controlled rule replay
+
+- Keep the case dataset fixed while changing one explicit threshold. This isolates the effect of the encoded rule from changes to the input population.
+- Inspect cases moving across the boundary, including exact-threshold values and missing/non-numeric values; verify changed, unchanged and unverified outcomes separately.
+- Review [rule evaluation and API code](app.py), [tests](tests/) and [computed example evidence](docs/demo-results.json). The dependency map is reviewer-defined rather than automatically inferred.
+
+The core distinction is reproducible decision replay, not automatic interpretation of every clause in a policy document.
+
 ## Screenshots and interface
 
 The dashboard includes interactive KPIs, visual summaries, navigation, file imports, review filters, export controls and local run history. The figure above displays results calculated from the included fictional dataset.

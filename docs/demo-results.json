@@ -1,0 +1,217 @@
+{
+  "name": "requests.csv",
+  "total": 16,
+  "changed": 7,
+  "unchanged": 8,
+  "unverified": 1,
+  "diff": [
+    {
+      "type": "replace",
+      "old": [
+        {
+          "line": 3,
+          "text": "2. Purchases of INR 25,000 or more require manager approval."
+        }
+      ],
+      "new": [
+        {
+          "line": 3,
+          "text": "2. Purchases of INR 50,000 or more require manager approval."
+        }
+      ]
+    },
+    {
+      "type": "insert",
+      "old": [],
+      "new": [
+        {
+          "line": 6,
+          "text": "5. The approval form must show the current threshold."
+        }
+      ]
+    }
+  ],
+  "rule": {
+    "field": "Amount",
+    "operator": ">=",
+    "old_threshold": "25000",
+    "new_threshold": "50000",
+    "true_label": "Manager approval",
+    "false_label": "Standard approval",
+    "source_old": 3,
+    "source_new": 3
+  },
+  "evidence": {
+    "old": {
+      "line": 3,
+      "text": "2. Purchases of INR 25,000 or more require manager approval."
+    },
+    "new": {
+      "line": 3,
+      "text": "2. Purchases of INR 50,000 or more require manager approval."
+    }
+  },
+  "outcomes": [
+    {
+      "row": 2,
+      "request": "PR-001",
+      "value": "12000",
+      "before": "Standard approval",
+      "after": "Standard approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 3,
+      "request": "PR-002",
+      "value": "24999",
+      "before": "Standard approval",
+      "after": "Standard approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 4,
+      "request": "PR-003",
+      "value": "25000",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 5,
+      "request": "PR-004",
+      "value": "32000",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 6,
+      "request": "PR-005",
+      "value": "49999",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 7,
+      "request": "PR-006",
+      "value": "50000",
+      "before": "Manager approval",
+      "after": "Manager approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 8,
+      "request": "PR-007",
+      "value": "75000",
+      "before": "Manager approval",
+      "after": "Manager approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 9,
+      "request": "PR-008",
+      "value": "26000",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 10,
+      "request": "PR-009",
+      "value": "10000",
+      "before": "Standard approval",
+      "after": "Standard approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 11,
+      "request": "PR-010",
+      "value": "45000",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 12,
+      "request": "PR-011",
+      "value": "85000",
+      "before": "Manager approval",
+      "after": "Manager approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 13,
+      "request": "PR-012",
+      "value": "unknown",
+      "before": "Unverified",
+      "after": "Unverified",
+      "status": "Unverified"
+    },
+    {
+      "row": 14,
+      "request": "PR-013",
+      "value": "35000",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 15,
+      "request": "PR-014",
+      "value": "49900",
+      "before": "Manager approval",
+      "after": "Standard approval",
+      "status": "Changed"
+    },
+    {
+      "row": 16,
+      "request": "PR-015",
+      "value": "22000",
+      "before": "Standard approval",
+      "after": "Standard approval",
+      "status": "Unchanged"
+    },
+    {
+      "row": 17,
+      "request": "PR-016",
+      "value": "150000",
+      "before": "Manager approval",
+      "after": "Manager approval",
+      "status": "Unchanged"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "Purchase request form",
+      "owner": "Procurement",
+      "state": "Mapped",
+      "review": "Review required"
+    },
+    {
+      "name": "ERP approval routing",
+      "owner": "IT",
+      "state": "Mapped",
+      "review": "Review required"
+    },
+    {
+      "name": "Approval FAQ",
+      "owner": "Operations",
+      "state": "Proposed",
+      "review": "Review required"
+    }
+  ],
+  "threshold_changed": true,
+  "before_counts": {
+    "Standard approval": 4,
+    "Manager approval": 11,
+    "Unverified": 1
+  },
+  "after_counts": {
+    "Standard approval": 11,
+    "Manager approval": 4,
+    "Unverified": 1
+  },
+  "id": "ede336a2e75c4e7d",
+  "created": "2026-12-22T09:30:32+00:00"
+}

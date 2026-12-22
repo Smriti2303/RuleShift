@@ -1,0 +1,17 @@
+Request ID,Amount,Department
+PR-001,12000,Operations
+PR-002,24999,Finance
+PR-003,25000,IT
+PR-004,32000,Procurement
+PR-005,49999,IT
+PR-006,50000,Operations
+PR-007,75000,Finance
+PR-008,26000,Procurement
+PR-009,10000,IT
+PR-010,45000,Operations
+PR-011,85000,Finance
+PR-012,unknown,Procurement
+PR-013,35000,Finance
+PR-014,49900,Operations
+PR-015,22000,Procurement
+PR-016,150000,IT

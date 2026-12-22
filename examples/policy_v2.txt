@@ -1,0 +1,6 @@
+Fictional purchase approval policy
+1. All requests must contain a valid purchase request ID.
+2. Purchases of INR 50,000 or more require manager approval.
+3. Purchases below the threshold follow standard approval.
+4. Procurement keeps a record of each approved request.
+5. The approval form must show the current threshold.
